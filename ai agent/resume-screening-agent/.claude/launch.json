@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "resume-screening-agent",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "streamlit", "run", "app.py", "--server.headless", "true", "--server.port", "8501"],
+      "cwd": "C:\\claude\\ai agent\\resume-screening-agent",
+      "port": 8501
+    }
+  ]
+}
